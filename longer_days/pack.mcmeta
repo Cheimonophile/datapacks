@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Makes days 3x longer (~60 min full cycle). Run /function longer_days:uninstall to remove."
+  }
+}
